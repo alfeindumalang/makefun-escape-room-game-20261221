@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamar Lentera Terakhir — The Lantern Keeper's Room</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a101e; color: #dbe6f7;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 10px; box-sizing: border-box; }
+  canvas { width: 100%; height: auto; display: block; border-radius: 12px;
+    box-shadow: 0 12px 44px rgba(0,0,0,.55); background: #16203a; }
+  footer { text-align: center; font-size: 14px; color: #8fa3c4; padding: 10px 4px 4px; }
+  footer b { color: #ffd98a; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <footer>
+    <b>Klik</b> objek untuk memeriksa &nbsp;·&nbsp; <b>WASD/panah</b> bergerak, <b>E</b> interaksi
+    &nbsp;·&nbsp; <b>H</b> petunjuk &nbsp;·&nbsp; <b>I</b> inventaris &nbsp;·&nbsp; <b>R</b> ulang
+    &nbsp;·&nbsp; Kabur sebelum lilin 5 menit padam!
+  </footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
